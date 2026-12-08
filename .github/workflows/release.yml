@@ -35,7 +35,10 @@ concurrency:
 jobs:
   release-proposal:
     name: Update release proposal
-    if: github.event_name == 'push'
+    # Only the canonical repository proposes releases: this mirror inherits
+    # tags inconsistently and never owns the manifest. The fork flag cannot
+    # be used here because this mirror is not a GitHub fork.
+    if: github.event_name == 'push' && github.repository == 'morluto/rea'
     runs-on: ubuntu-latest
     permissions:
       contents: write
