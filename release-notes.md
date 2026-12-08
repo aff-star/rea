@@ -2,7 +2,7 @@
 ---
 
 
-## [6.11.0](https://github.com/aff-star/rea/compare/rea-agents-6.10.1...rea-agents-6.11.0) (2026-11-27)
+## [6.11.0](https://github.com/aff-star/rea/compare/rea-agents-6.10.1...rea-agents-6.11.0) (2026-12-08)
 
 
 ### ⚠ BREAKING CHANGES
@@ -158,6 +158,7 @@
 * **ci:** bind timing evidence to its workflow attempt ([#14080](https://github.com/aff-star/rea/issues/14080)) ([bc19c8d](https://github.com/aff-star/rea/commit/bc19c8d21fbe26be280db55faae92bac2c12c20e))
 * **ci:** bound browser runtime fixture source readiness ([#14364](https://github.com/aff-star/rea/issues/14364)) ([a9e34a4](https://github.com/aff-star/rea/commit/a9e34a4aaef89138d7b89da7f9d1965bafe16365))
 * **ci:** check the MCP SDK validator option in its constructor slot ([#13266](https://github.com/aff-star/rea/issues/13266)) ([411e78e](https://github.com/aff-star/rea/commit/411e78ea64355320c034f40ea0fda6c089255b28))
+* **ci:** classify analysisResourceLimits as a reverse-tools input ([6e1ec9e](https://github.com/aff-star/rea/commit/6e1ec9e9930aa861cc2d22d0be89f6917c688b4e))
 * **ci:** close static-check cache gaps and prune stale settings ([#14017](https://github.com/aff-star/rea/issues/14017)) ([5817ebb](https://github.com/aff-star/rea/commit/5817ebb288612f5aa364398ec1d5e70006888203))
 * **ci:** fall back to Ubuntu Azure archive in recorded-crash container ([#14061](https://github.com/aff-star/rea/issues/14061)) ([d02be92](https://github.com/aff-star/rea/commit/d02be9207e3060c882273b526a5d7acb2522c781))
 * **ci:** keep equal-duration shard allocation from leaving jobs empty ([#14257](https://github.com/aff-star/rea/issues/14257)) ([5aef49a](https://github.com/aff-star/rea/commit/5aef49a421bf6ccefc5f55dbf1b032c77dba49a8))
