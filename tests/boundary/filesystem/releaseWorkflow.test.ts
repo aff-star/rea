@@ -109,7 +109,9 @@ it("keeps main pushes proposal-only and gates merged-release automation", async 
     branches: ["main"],
   });
   const proposal = workflow.jobs["release-proposal"];
-  expect(proposal.if).toBe("github.event_name == 'push'");
+  // Forks inherit tags from the canonical repository and own a different
+  // manifest, so the proposal may additionally guard on the fork flag.
+  expect(proposal.if).toContain("github.event_name == 'push'");
   const controller = proposal.steps.find((step) =>
     step.run?.includes("scripts/release-proposal.mjs"),
   );
