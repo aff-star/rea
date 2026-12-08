@@ -4,10 +4,12 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "23 1,5,7,11,13,17,19,23 * * *"
-    - cron: "23 9,15,21 * * *"
-    - cron: "23 3 * * *"
+  # Scheduled qualification belongs to the canonical repository; this fork
+  # runs CI on push, pull request, and manual dispatch only.
+  # schedule:
+  #   - cron: "23 1,5,7,11,13,17,19,23 * * *"
+  #   - cron: "23 9,15,21 * * *"
+  #   - cron: "23 3 * * *"
   workflow_dispatch:
   workflow_call:
     inputs:
