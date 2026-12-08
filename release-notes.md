@@ -1469,6 +1469,7 @@
 * **release:** skip the release proposal job in forks ([3ebe993](https://github.com/aff-star/rea/commit/3ebe993dd41d82928a874d325b53c2aa95190bcc))
 * run the verified actionlint release binary ([#14309](https://github.com/aff-star/rea/issues/14309)) ([21facfd](https://github.com/aff-star/rea/commit/21facfdeac604d6afcb7ce4495388c2d8afaae63))
 * shallow-checkout the classifier for qualification runs ([#14312](https://github.com/aff-star/rea/issues/14312)) ([b73cc58](https://github.com/aff-star/rea/commit/b73cc58925f09c08dca88cbbe1e04d7182cf7643))
+* stop scheduled runs on this fork ([9ea68c3](https://github.com/aff-star/rea/commit/9ea68c34039730f366bb2fc8fc53042b06f53339))
 * validate workflow anchors with actionlint 1.7.12 ([#14298](https://github.com/aff-star/rea/issues/14298)) ([f919526](https://github.com/aff-star/rea/commit/f9195263d0ae23df996d28f4a7bf848067d936fa))
 * wait for static checks before broad PR test shards ([#14299](https://github.com/aff-star/rea/issues/14299)) ([b8dd2c4](https://github.com/aff-star/rea/commit/b8dd2c47d46419b0d82d03c1de2f261b7ffe3f73))
 
