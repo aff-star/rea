@@ -29,7 +29,9 @@ const workflowDocument = z
     on: z.object({
       push: triggerPathsSchema,
       pull_request: triggerPathsSchema,
-      schedule: z.array(z.object({ cron: z.string() })),
+      // Mirrors may drop the scheduled trigger; the canonical shape is kept
+      // whenever it exists.
+      schedule: z.array(z.object({ cron: z.string() })).optional(),
       workflow_dispatch: z.unknown(),
     }),
     permissions: z.object({ contents: z.literal("read") }),
