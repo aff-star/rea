@@ -35,8 +35,8 @@ on:
       - "**/*.csv"
       - "licenses/**"
       - ".git-blame-ignore-revs"
-  schedule:
-    - cron: "37 5 * * 1"
+  # schedule:
+  #   - cron: "37 5 * * 1"
   workflow_dispatch:
 
 permissions:
